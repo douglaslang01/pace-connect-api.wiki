@@ -24,7 +24,7 @@
     <tbody>
       <tr>
         <td>Gestão de Usuários</td>
-        <td><a href="#">Acessar Documento</a></td>
+        <td><a href="https://github.com/douglaslang01/pace-connect-api/wiki/Plano-e-Estrat%C3%A9gia--de-Testes-Adaptada-%E2%80%90-Gest%C3%A3o-de-Usu%C3%A1rios">Acessar Documento</a></td>
         <td>14 horas</td>
       </tr>
       <tr>
