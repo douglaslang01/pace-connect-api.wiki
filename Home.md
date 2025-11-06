@@ -11,7 +11,7 @@
   </p>
 
   <h2>2. Escopo e Referência aos Planos de Testes Específicos</h2>
-  <p>O plano de testes integrado abrange os seguintes épicos:</p>
+  <p>O plano de testes e estratégia de testes adaptada abrange os seguintes épicos:</p>
 
   <table>
     <thead>
