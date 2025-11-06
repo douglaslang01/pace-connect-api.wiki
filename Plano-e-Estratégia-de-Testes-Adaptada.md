@@ -29,7 +29,7 @@
       </tr>
       <tr>
         <td>Gestão de Treinos</td>
-        <td><a href="#" target="_blank">Acessar Documento</a></td>
+        <td><a href="https://github.com/douglaslang01/pace-connect-api/wiki/Plano-e-Estrat%C3%A9gia-de-Testes-Adaptada-%E2%80%93-Gest%C3%A3o-de-Treinos" target="_blank">Acessar Documento</a></td>
         <td>18 horas</td>
       </tr>
       <tr>
