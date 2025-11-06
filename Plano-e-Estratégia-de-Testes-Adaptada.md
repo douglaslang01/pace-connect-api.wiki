@@ -29,12 +29,12 @@
       </tr>
       <tr>
         <td>Gestão de Treinos</td>
-        <td><a href="#">Acessar Documento</a></td>
+        <td><a href="#" target="_blank">Acessar Documento</a></td>
         <td>18 horas</td>
       </tr>
       <tr>
         <td>Consolidação e Agrupamento de Alunos por Pace</td>
-        <td><a href="#">Acessar Documento</a></td>
+        <td><a href="#" target="_blank">Acessar Documento</a></td>
         <td>16 horas</td>
       </tr>
     </tbody>
