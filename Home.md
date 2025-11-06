@@ -34,7 +34,7 @@
       </tr>
       <tr>
         <td>Consolidação e Agrupamento de Alunos por Pace</td>
-        <td><a href="#" target="_blank">Acessar Documento</a></td>
+        <td><a href="https://github.com/douglaslang01/pace-connect-api/wiki/Plano-e-Estrat%C3%A9gia-de-Testes-Adaptada-%E2%80%93-Consolida%C3%A7%C3%A3o-e-Agrupamento-de-Alunos-por-Pace" target="_blank">Acessar Documento</a></td>
         <td>16 horas</td>
       </tr>
     </tbody>
