@@ -46,7 +46,12 @@
     </tfoot>
   </table>
 
-  <h2>3. Considerações Finais</h2>
+<h2>3. Casos de Testes</h2>
+  <p>
+    Todos os casos de teste desenvolvidos para este projeto estão devidamente documentados e organizados no <a href="https://github.com/douglaslang01/pace-connect-api/wiki/Casos-de-Teste" target="_blank"><b>documento de casos de teste</b></a>. O documento serve como referência técnica para acompanhamento, auditoria e manutenção dos testes, garantindo transparência e rastreabilidade ao processo de validação do sistema.
+  </p>
+
+  <h2>4. Considerações Finais</h2>
   <p>
     Este plano integrado deve ser atualizado sempre que houver alterações significativas nos planos de testes individuais ou na arquitetura do sistema. Ele serve como guia de alto nível para garantir que todos os testes do sistema sejam devidamente validados.
   </p>
