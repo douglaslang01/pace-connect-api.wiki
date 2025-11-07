@@ -48,7 +48,7 @@
 
 <h2>3. Casos de Testes</h2>
   <p>
-    Todos os casos de teste desenvolvidos para este projeto estão devidamente documentados e organizados no <a href="https://github.com/douglaslang01/pace-connect-api/wiki/Casos-de-Teste" target="_blank"><b>documento de casos de teste</b></a>. O documento serve como referência técnica para acompanhamento, auditoria e manutenção dos testes, garantindo transparência e rastreabilidade ao processo de validação do sistema.
+    Todos os casos de teste desenvolvidos para este projeto estão documentados e organizados no <a href="https://github.com/douglaslang01/pace-connect-api/wiki/Casos-de-Teste" target="_blank"><b>documento de casos de teste</b></a>. O documento serve como referência técnica para acompanhamento, auditoria e manutenção dos testes, garantindo transparência e rastreabilidade ao processo de validação do sistema.
   </p>
 
   <h2>4. Considerações Finais</h2>
