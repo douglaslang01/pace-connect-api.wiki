@@ -2,8 +2,6 @@ Os casos de teste deste projeto foram desenvolvidos utilizando a linguagem Gherk
 
 Toda a documentação dos testes está disponível na pasta `test\features`, localizada no repositório oficial do projeto no GitHub. Além disso, **todos os cenários foram automatizados**, garantindo maior eficiência e confiabilidade no processo de validação das funcionalidades.
 
-Para referência rápida, os casos de teste estão também expostos abaixo:
-
 ### **Registro de Usuários:** [registerUser.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/registerUser.feature)
 <details>
   <summary>Casos de Teste</summary>
