@@ -56,8 +56,7 @@
     Todos os <b>defeitos identificados</b> e as <b>sugestões de melhoria</b> relacionadas ao projeto estão devidamente documentados na seção de <i>Issues</i> do repositório no GitHub. 
   </p>
   <p>
-   Você pode acessar diretamente a área de <em>Issues</em> por meio do seguinte link: 
-    🔗 <a href="https://github.com/douglaslang01/pace-connect-api/issues" target="_blank">https://github.com/douglaslang01/pace-connect-api/issues</a>
+   Você pode acessar diretamente a área de <em>Issues</em> por meio do seguinte link: <a href="https://github.com/douglaslang01/pace-connect-api/issues" target="_blank">https://github.com/douglaslang01/pace-connect-api/issues</a>
   </p>
 
   <h2>5. Considerações Finais</h2>
