@@ -2,7 +2,8 @@ Os casos de teste deste projeto foram desenvolvidos utilizando a linguagem Gherk
 
 Toda a documentação dos testes está disponível na pasta `test\features`, localizada no repositório oficial do projeto no GitHub. Além disso, **todos os cenários foram automatizados**, garantindo maior eficiência e confiabilidade no processo de validação das funcionalidades.
 
-### **Registro de Usuários:** [registerUser.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/registerUser.feature)
+## Épico - Gestão de Usuários
+### **US01 - Registro de Usuários:** [registerUser.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/registerUser.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -69,7 +70,7 @@ Feature: Registro de Usuário
 
 </details>
 
-### **Login:** [login.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/login.feature)
+### **US02- Login do Usuário:** [login.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/login.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -110,7 +111,7 @@ Feature: Login do Usuário
 
 </details>
 
-### **Busca de Usuários:** [listUsers.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/listUsers.feature)
+### **US03 - Consulta de dados do Usuários:** [listUsers.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/users/listUsers.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -174,7 +175,8 @@ Feature: Consulta de Usuário por ID
 
 </details>
 
-### **Registro de Treinos:** [registerTraining.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/registerTraining.feature)
+## Épico -  Gestão de Treinos
+### **US04 - Registro de Treinos:** [registerTraining.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/registerTraining.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -241,7 +243,7 @@ Feature: Registro de Treinos
 
 </details>
 
-### **Consulta de Treinos do Usuário Logado:** [listMyTrainings.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/listMyTrainings.feature)
+### **US05 - Consulta de Treinos próprios:** [listMyTrainings.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/listMyTrainings.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -278,7 +280,7 @@ Feature: Consulta de Treinos do Usuário Logado
 
 </details>
 
-### **Consulta de Treinos por ID do Usuário:** [listTrainingsByUserId.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/listTrainingsByUserId.feature)
+### **US06 - Consulta de Treinos por ID do Usuário:** [listTrainingsByUserId.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/listTrainingsByUserId.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -320,7 +322,7 @@ Feature: Consulta de Treinos por ID do Usuário
 
 </details>
 
-### **Exclusão de Treinos:** [deleteTrainingById.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/deleteTrainingById.feature)
+### **US07 - Exclusão de Treinos:** [deleteTrainingById.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/deleteTrainingById.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -362,7 +364,8 @@ Feature: Exclusão de Treinos
 
 </details>
 
-### **Agrupamento de alunos por pace:** [workoutGroup.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/workoutGroup.feature)
+## Épico - Consolidação e Agrupamento de Alunos por Pace
+### **US09 - Agrupamento de alunos por pace:** [workoutGroup.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/workoutGroup.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -399,7 +402,7 @@ Feature: Agrupamento de alunos por pace
 
 </details>
 
-### **Consolidação do Pace por Aluno:** [consolidatePace.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/consolidatePace.feature)
+### **US08 - Consolidação do Pace por Aluno:** [consolidatePace.feature](https://github.com/douglaslang01/pace-connect-api/blob/main/test/features/trainings/consolidatePace.feature)
 <details>
   <summary>Casos de Teste</summary>
 
@@ -456,7 +459,6 @@ Feature: Consolidação do Pace por Aluno
         Then o sistema deve retornar status 400
         And deve exibir mensagem de formato inválido para userId
 ```
-
 </details>
 
 
