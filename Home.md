@@ -56,10 +56,24 @@
     Todos os <b>defeitos identificados</b> e as <b>sugestões de melhoria</b> relacionadas ao projeto estão documentados na seção de <i>Issues</i> do repositório no GitHub. 
   </p>
   <p>
-   Você pode acessar diretamente a área de <em>Issues</em> por meio do seguinte link: <a href="https://github.com/douglaslang01/pace-connect-api/issues" target="_blank">https://github.com/douglaslang01/pace-connect-api/issues</a>
+   Você pode acessar diretamente a área de <em>Issues</em> por meio do seguinte link:
+   <p> 
+    🔗 <a href="https://github.com/douglaslang01/pace-connect-api/issues" target="_blank">https://github.com/douglaslang01/pace-connect-api/issues</a>
+   </p>
   </p>
 
-  <h2>5. Considerações Finais</h2>
+  <h2>5. Testes de Performance</h2>
+  <p>
+    Os <strong>testes de performance</strong> planejados estão descritos nos <strong>planos de testes específicos</strong>. Esses testes foram executados conforme os critérios definidos nos planos de testes específicos e seus resultados estão documentados em relatório técnico.
+  </p>
+  <p>
+    Todo o detalhamento, incluindo os planos, métricas utilizadas e o relatório com os resultados obtidos, está disponível na página dedicada aos testes de performance no GitHub:
+  </p>
+  <p>
+    🔗 <a href="https://github.com/douglaslang01/pace-connect-api/wiki/Testes-de-Performance" target="_blank">Acessar página de Testes de Performance</a>
+  </p>
+
+  <h2>6. Considerações Finais</h2>
   <p>
     Este plano integrado deve ser atualizado sempre que houver alterações significativas nos planos de testes individuais ou na arquitetura do sistema. Ele serve como guia de alto nível para garantir que todos os testes do sistema sejam devidamente validados.
   </p>
