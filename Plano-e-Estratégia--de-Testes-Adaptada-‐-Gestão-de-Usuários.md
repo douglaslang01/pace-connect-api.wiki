@@ -22,7 +22,7 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>US01</td><td>Cadastro de um novo usuário</td><td>2</td></tr>
+      <tr><td>US01</td><td>Registro de Usuários</td><td>2</td></tr>
       <tr><td>US02</td><td>Login do usuário</td><td>6</td></tr>
       <tr><td>US03</td><td>Consulta dos dados de usuários</td><td>6</td></tr>
     </tbody>
@@ -30,7 +30,7 @@
 
   <h2>3. Condições de Teste e Camadas</h2>
 
-  <h3>US01: Cadastro de um novo usuário</h3>
+  <h3>US01: Registro de Usuários</h3>
   <table>
     <thead>
       <tr>
